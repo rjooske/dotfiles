@@ -100,3 +100,6 @@ eval "$(fnm env --shell zsh)"
 #
 # # opam configuration
 # [[ ! -r /Users/rjooske/.opam/opam-init/init.zsh ]] || source /Users/rjooske/.opam/opam-init/init.zsh  > /dev/null 2> /dev/null
+
+# opencode
+export PATH=/Users/rjooske/.opencode/bin:$PATH
