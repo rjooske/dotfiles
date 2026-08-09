@@ -27,8 +27,9 @@ alias lg='lx --tree -I ".git|node_modules"'
 alias yp='yank_path'
 alias nv='nvim'
 alias icat='kitty +kitten icat'
-# Ephemeral playground
-alias ep='cd $(mktemp -d)'
+alias ep='cd $(mktemp -d)' # Ephemeral playground
+alias claude='claude --allow-dangerously-skip-permissions'
+alias randport='printf $(shuf -i 1024-65535 -n 1) | tee >(pbcopy)'
 
 alias get_idf='. $HOME/esp/esp-idf/export.sh'
 
