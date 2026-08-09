@@ -93,6 +93,8 @@ function atcstart() {
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
+eval "$(fnm env --shell zsh)"
+
 # # Haskell
 # [ -f "/Users/rjooske/.ghcup/env" ] && source "/Users/rjooske/.ghcup/env" # ghcup-env
 #
