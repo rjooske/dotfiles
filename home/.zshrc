@@ -87,7 +87,7 @@ export PATH="$HOME/code/atcoder/tools/bin:$PATH"
 function atcstart() {
     atcinit "$1" <(pbpaste) || return 1
     cd "$1"
-    nvim -c '/input!' -c 'nohl' src/main.rs
+    nvim -c '/input!' -c 'nohl' -c 'norm zz' src/main.rs
     cd -
 }
 
