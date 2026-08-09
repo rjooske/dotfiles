@@ -73,12 +73,13 @@ export PROMPT='%F{yellow}$(git_current_branch)%f
 
 autoload -Uz compinit && compinit
 
-export PATH="$HOME/bin:$PATH"
-export PATH="$HOME/code/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/.cabal/bin:$PATH"
 export PATH="$HOME/go/bin:$PATH"
 export PATH="$HOME/code/atcoder/tools/bin:$PATH"
+export PATH="$HOME/code/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/bin:$PATH"
 
 # The directory contains python3 and pip3 which shouldn't take precedence over
 # the normally installed ones
