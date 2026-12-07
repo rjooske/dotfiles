@@ -109,3 +109,7 @@ export PATH=/Users/rjooske/.opencode/bin:$PATH
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/Users/rjooske/.lmstudio/bin"
 # End of LM Studio CLI section
+
+# >>> coursier install directory >>>
+export PATH="$PATH:/Users/rjooske/Library/Application Support/Coursier/bin"
+# <<< coursier install directory <<<
